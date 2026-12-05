@@ -1792,3 +1792,388 @@ a:focus-visible {
     }
 
 }
+
+
+/* =========================================
+   NEW PREMIUM THEME
+   Graphite + Emerald + Champagne Gold
+========================================= */
+
+:root {
+    --bg: #101820;
+    --bg-secondary: #131F24;
+    --card: #1A292C;
+    --card-hover: #223638;
+
+    --purple: #2F8F75;
+    --purple-light: #D6B77A;
+    --cyan: #D6B77A;
+    --cyan-light: #E8D5A8;
+
+    --text: #F2F4F1;
+    --muted: #AAB8B2;
+    --border: rgba(214, 183, 122, 0.16);
+
+    --gradient: linear-gradient(
+        120deg,
+        #2F8F75,
+        #4C9B80,
+        #D6B77A
+    );
+}
+
+/* GLOBAL */
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+::selection {
+    background: #2F8F75;
+    color: #ffffff;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: rgba(16, 24, 32, 0.90);
+    border-bottom-color: rgba(214, 183, 122, 0.16);
+}
+
+.logo span,
+nav a:hover {
+    color: var(--cyan);
+}
+
+.nav-button {
+    border-color: var(--purple);
+    background: rgba(47, 143, 117, 0.10);
+}
+
+.nav-button:hover {
+    background: var(--gradient);
+}
+
+/* HERO */
+
+.hero {
+    background:
+        radial-gradient(
+            ellipse at 80% 35%,
+            rgba(214, 183, 122, 0.09),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 15% 45%,
+            rgba(47, 143, 117, 0.17),
+            transparent 40%
+        );
+}
+
+.hero::before {
+    background-image: radial-gradient(
+        rgba(214, 183, 122, 0.18) 1px,
+        transparent 1px
+    );
+}
+
+.small-heading {
+    color: var(--cyan);
+}
+
+.hero h1 span,
+.about-grid h3 span,
+.contact-section h2 span {
+    background: var(--gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* BUTTONS */
+
+.primary-btn,
+.contact-cta {
+    background: var(--gradient);
+    color: #ffffff;
+    box-shadow: 0 8px 25px rgba(47, 143, 117, 0.18);
+}
+
+.primary-btn:hover,
+.contact-cta:hover {
+    box-shadow: 0 12px 30px rgba(47, 143, 117, 0.25);
+}
+
+.secondary-btn:hover,
+.social-links a:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+/* CODE CARD */
+
+.code-card {
+    background: rgba(26, 41, 44, 0.95);
+    border-color: rgba(214, 183, 122, 0.23);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.35);
+}
+
+.purple {
+    color: #D6B77A;
+}
+
+.cursor {
+    color: #2F8F75;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading span {
+    color: var(--cyan);
+}
+
+.section-heading::after {
+    background: var(--gradient);
+}
+
+/* ABOUT */
+
+.about-highlight {
+    color: var(--cyan-light);
+}
+
+.about-highlight-card {
+    background: rgba(26, 41, 44, 0.85);
+    border-color: rgba(214, 183, 122, 0.16);
+}
+
+.about-highlight-card:hover {
+    border-color: var(--cyan);
+}
+
+.about-highlight-card span {
+    color: var(--cyan);
+}
+
+/* SKILLS */
+
+.skill-card,
+.service-card,
+.timeline-content {
+    background: rgba(26, 41, 44, 0.90);
+    border-color: rgba(214, 183, 122, 0.15);
+}
+
+.skill-card:hover,
+.service-card:hover,
+.timeline-content:hover {
+    border-color: var(--cyan);
+    box-shadow: 0 12px 35px rgba(47, 143, 117, 0.09);
+}
+
+.skill-card > i,
+.service-card > i {
+    color: var(--purple-light);
+}
+
+.skill-tags span,
+.service-tech {
+    color: #E8D5A8;
+    background: rgba(47, 143, 117, 0.12);
+    border-color: rgba(47, 143, 117, 0.30);
+}
+
+/* SERVICES */
+
+.service-card::before {
+    background: var(--gradient);
+}
+
+.service-number {
+    color: rgba(214, 183, 122, 0.40);
+}
+
+/* PROJECTS */
+
+.project-card {
+    background: var(--card);
+    border-color: rgba(214, 183, 122, 0.16);
+}
+
+.project-card:hover {
+    border-color: rgba(214, 183, 122, 0.65);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.project-image {
+    background: linear-gradient(
+        135deg,
+        #1A292C,
+        #243A38
+    );
+}
+
+.project-image span {
+    color: var(--cyan-light);
+}
+
+.tags span {
+    color: #E8D5A8;
+    background: rgba(47, 143, 117, 0.12);
+    border-color: rgba(47, 143, 117, 0.25);
+}
+
+.project-link {
+    color: var(--cyan-light);
+    background: rgba(47, 143, 117, 0.09);
+    border-color: rgba(47, 143, 117, 0.35);
+}
+
+.project-link:hover {
+    color: #101820;
+    background: var(--cyan);
+    border-color: var(--cyan);
+}
+
+/* CAMPUSFLOW PREVIEW */
+
+.project-campusflow {
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(214, 183, 122, 0.15),
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #1A292C,
+            #245044,
+            #1B3834
+        );
+}
+
+.campusflow-preview i {
+    color: var(--cyan);
+}
+
+.campusflow-preview small {
+    color: var(--cyan-light);
+}
+
+.project-campusflow span {
+    color: var(--cyan-light);
+    background: rgba(47, 143, 117, 0.20);
+    border-color: rgba(214, 183, 122, 0.30);
+}
+
+/* EXPENSE TRACKER */
+
+.expense-preview span {
+    color: var(--cyan-light);
+}
+
+/* EDUCATION TIMELINE */
+
+.timeline-item {
+    border-left-color: rgba(47, 143, 117, 0.45);
+}
+
+.timeline-dot {
+    background: var(--cyan);
+    box-shadow: 0 0 15px rgba(214, 183, 122, 0.35);
+}
+
+.timeline-content span,
+.timeline-date,
+.timeline-institute {
+    color: var(--cyan-light);
+}
+
+.timeline-type {
+    color: var(--purple-light);
+}
+
+/* CONTACT */
+
+.contact-section {
+    background:
+        radial-gradient(
+            circle at 20% 50%,
+            rgba(47, 143, 117, 0.15),
+            transparent 38%
+        ),
+        radial-gradient(
+            circle at 85% 50%,
+            rgba(214, 183, 122, 0.09),
+            transparent 32%
+        );
+}
+
+.contact-links a {
+    background: rgba(26, 41, 44, 0.90);
+    border-color: rgba(214, 183, 122, 0.16);
+}
+
+.contact-links a:hover {
+    border-color: var(--cyan);
+    background: rgba(47, 143, 117, 0.08);
+}
+
+.contact-links a > i:first-child {
+    color: var(--cyan);
+}
+
+.contact-links a div span {
+    color: var(--cyan-light);
+}
+
+/* AVAILABILITY */
+
+.availability {
+    color: #C5E5D7;
+    background: rgba(47, 143, 117, 0.12);
+    border-color: rgba(47, 143, 117, 0.35);
+}
+
+.availability-dot {
+    background: #55C49A;
+    box-shadow: 0 0 10px rgba(85, 196, 154, 0.65);
+}
+
+/* MOBILE NAVIGATION */
+
+.menu-toggle {
+    background: rgba(47, 143, 117, 0.10);
+    border-color: rgba(214, 183, 122, 0.25);
+}
+
+.menu-toggle span {
+    background: var(--cyan-light);
+}
+
+@media (max-width: 900px) {
+    .nav-container nav {
+        background: #1A292C;
+        border-color: rgba(214, 183, 122, 0.22);
+    }
+
+    .nav-container nav a:hover {
+        color: var(--cyan-light);
+        background: rgba(47, 143, 117, 0.12);
+    }
+}
+
+/* FOOTER */
+
+footer {
+    background: #0B1319;
+    border-top-color: rgba(214, 183, 122, 0.16);
+}
+
+/* FOCUS ACCESSIBILITY */
+
+a:focus-visible {
+    outline-color: var(--cyan-light);
+}
+
